@@ -1,30 +1,6 @@
 [
   {
     "artist": [
-      "BLACK DEATH"
-    ],
-    "link": "https://noclasscle.com/events/black-death",
-    "date": "2026-11-28T00:00:01",
-    "venue": "No Class"
-  },
-  {
-    "artist": [
-      "HOLIDAY PHOTOS W/ SATAN"
-    ],
-    "link": "https://noclasscle.com/events/holiday-photos-satan-2026",
-    "date": "2026-11-29T00:00:01",
-    "venue": "No Class"
-  },
-  {
-    "artist": [
-      "SOUP POTLUCK"
-    ],
-    "link": "https://noclasscle.com/events/soup-potluck-4",
-    "date": "2026-11-30T00:00:01",
-    "venue": "No Class"
-  },
-  {
-    "artist": [
       "I HATE IT TOO"
     ],
     "link": "https://noclasscle.com/events/i-hate-it-too",
@@ -145,6 +121,14 @@
   },
   {
     "artist": [
+      "BLUTO"
+    ],
+    "link": "https://noclasscle.com/events/bluto-amalgamation-chaos-eater",
+    "date": "2027-01-14T00:00:01",
+    "venue": "No Class"
+  },
+  {
+    "artist": [
       "JUDGEMENT DAY 4"
     ],
     "link": "https://noclasscle.com/events/judgement-day-4",
@@ -161,10 +145,42 @@
   },
   {
     "artist": [
+      "A BLOODBATH IN BOSTON"
+    ],
+    "link": "https://noclasscle.com/events/a-bloodbath-in-boston-a-kiss-before-burial",
+    "date": "2027-01-23T00:00:01",
+    "venue": "No Class"
+  },
+  {
+    "artist": [
+      "GIRL COLOGNE"
+    ],
+    "link": "https://noclasscle.com/events/girl-cologne-crownshy",
+    "date": "2027-01-29T00:00:01",
+    "venue": "No Class"
+  },
+  {
+    "artist": [
       "CHALKED"
     ],
     "link": "https://noclasscle.com/events/chalked-burialgrounds",
     "date": "2027-03-05T00:00:01",
+    "venue": "No Class"
+  },
+  {
+    "artist": [
+      "ODIOUS SANCTION"
+    ],
+    "link": "https://noclasscle.com/events/odious-sanction",
+    "date": "2027-03-06T00:00:01",
+    "venue": "No Class"
+  },
+  {
+    "artist": [
+      "BURIAL OATH"
+    ],
+    "link": "https://noclasscle.com/events/burial-oath-album-release",
+    "date": "2027-03-26T00:00:01",
     "venue": "No Class"
   }
 ]

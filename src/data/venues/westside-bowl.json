@@ -1,22 +1,6 @@
 [
   {
     "artist": [
-      "Smilo & The Ghost, The Whiskey Drinks"
-    ],
-    "link": "https://www.eventbrite.com/e/smilo-the-ghostthe-whiskey-drinks-tickets-2003106459342",
-    "date": "2026-11-28T00:00:01",
-    "venue": "Westside Bowl"
-  },
-  {
-    "artist": [
-      "Boogie Man Smash, Deli Bandits, The Frampton Brothers"
-    ],
-    "link": "https://www.eventbrite.com/e/boogie-man-smashdeli-banditsthe-frampton-brothers-tickets-1995038489828",
-    "date": "2026-11-28T00:00:01",
-    "venue": "Westside Bowl"
-  },
-  {
-    "artist": [
       "The Groovy Roots, Colour Phase, Sproot"
     ],
     "link": "https://www.eventbrite.com/e/the-groovy-rootscolour-phasesproot-tickets-1993018983430",
@@ -81,6 +65,14 @@
   },
   {
     "artist": [
+      "Blush, Potentia, Retrovertigo"
+    ],
+    "link": "https://www.eventbrite.com/e/blushpotentiaretrovertigo-tickets-2005638504758",
+    "date": "2026-01-02T00:00:01",
+    "venue": "Westside Bowl"
+  },
+  {
+    "artist": [
       "honeybee, Clouded, The Standby, Meddle"
     ],
     "link": "https://www.eventbrite.com/e/honeybeecloudedthe-standbymeddle-tickets-2005478434985",
@@ -133,6 +125,14 @@
     ],
     "link": "https://www.eventbrite.com/e/double-take-tickets-2000656264744",
     "date": "2026-02-27T00:00:01",
+    "venue": "Westside Bowl"
+  },
+  {
+    "artist": [
+      "The American Nimrods, The Billy Badass Band"
+    ],
+    "link": "https://www.eventbrite.com/e/the-american-nimrodsthe-billy-badass-band-tickets-2005575755072",
+    "date": "2026-04-23T00:00:01",
     "venue": "Westside Bowl"
   },
   {

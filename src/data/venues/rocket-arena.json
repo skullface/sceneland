@@ -92,5 +92,13 @@
     "link": "https://www.rocketarena.com/events/detail/phoebe-bridgers-270307",
     "date": "2027-03-07T00:00:01",
     "venue": "Rocket Arena"
+  },
+  {
+    "artist": [
+      "WWE Friday Night Smackdown"
+    ],
+    "link": "https://www.rocketarena.com/events/detail/wwe-friday-night-smackdown-270319",
+    "date": "2027-03-19T00:00:01",
+    "venue": "Rocket Arena"
   }
 ]

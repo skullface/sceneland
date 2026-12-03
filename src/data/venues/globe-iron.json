@@ -233,6 +233,14 @@
   },
   {
     "artist": [
+      "Shadow of Intent, with Archspire, Disembodied Tyrant, and Enterprise Earth"
+    ],
+    "link": "https://www.axs.com/events/1721132/shadow-of-intent-tickets",
+    "date": "2027-04-18T19:00:00",
+    "venue": "Globe Iron"
+  },
+  {
+    "artist": [
       "BigXthaPlug"
     ],
     "link": "https://www.axs.com/events/1688776/bigxthaplug-tickets",
@@ -245,6 +253,14 @@
     ],
     "link": "https://www.axs.com/events/1718698/snot-nonpoint-tickets",
     "date": "2027-05-07T19:00:00",
+    "venue": "Globe Iron"
+  },
+  {
+    "artist": [
+      "Joshua Slone, verygently"
+    ],
+    "link": "https://www.axs.com/events/1718678/joshua-slone-tickets",
+    "date": "2027-08-09T19:30:00",
     "venue": "Globe Iron"
   }
 ]

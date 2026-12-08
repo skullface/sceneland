@@ -1,14 +1,6 @@
 [
   {
     "artist": [
-      "Punkzilla Fest"
-    ],
-    "link": "https://www.eventbrite.com/e/punkzilla-fest-tickets-2003968127615",
-    "date": "2026-12-05T00:00:01",
-    "venue": "Westside Bowl"
-  },
-  {
-    "artist": [
       "Whores, We., Neighbor Dan"
     ],
     "link": "https://www.eventbrite.com/e/whoresweneighbor-dan-tickets-2002558186443",
@@ -37,6 +29,22 @@
     ],
     "link": "https://www.eventbrite.com/e/fitch-rock-band-tickets-2005105011064",
     "date": "2026-12-17T00:00:01",
+    "venue": "Westside Bowl"
+  },
+  {
+    "artist": [
+      "Sacksville Rhythm & Blues"
+    ],
+    "link": "https://www.eventbrite.com/e/sacksville-rhythm-blues-tickets-2006028536353",
+    "date": "2026-12-18T00:00:01",
+    "venue": "Westside Bowl"
+  },
+  {
+    "artist": [
+      "Don Tanner Band ,  Rajma"
+    ],
+    "link": "https://www.eventbrite.com/e/don-tanner-band-rajma-tickets-2006028006769",
+    "date": "2026-12-19T00:00:01",
     "venue": "Westside Bowl"
   },
   {
@@ -93,6 +101,14 @@
     ],
     "link": "https://www.eventbrite.com/e/sabonviolet-raypapershobo-phantasm-tickets-2005933171113",
     "date": "2026-01-30T00:00:01",
+    "venue": "Westside Bowl"
+  },
+  {
+    "artist": [
+      "Second Sight, Sweet Ignition, SweetSour"
+    ],
+    "link": "https://www.eventbrite.com/e/second-sightsweet-ignitionsweetsour-tickets-2006028075976",
+    "date": "2026-02-12T00:00:01",
     "venue": "Westside Bowl"
   },
   {

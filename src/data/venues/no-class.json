@@ -1,22 +1,6 @@
 [
   {
     "artist": [
-      "ROCK THE RIBBON"
-    ],
-    "link": "https://noclasscle.com/events/rock-the-ribbon-4",
-    "date": "2026-12-04T00:00:01",
-    "venue": "No Class"
-  },
-  {
-    "artist": [
-      "INOCULATION"
-    ],
-    "link": "https://noclasscle.com/events/nuclear-tomb",
-    "date": "2026-12-05T00:00:01",
-    "venue": "No Class"
-  },
-  {
-    "artist": [
       "CLOUDY WITH A CHANCE..."
     ],
     "link": "https://noclasscle.com/events/cloudy-with-a-chance-12-26",
@@ -101,6 +85,14 @@
     ],
     "link": "https://noclasscle.com/events/marquis-gaylords-odditorium-12-25-26-woke-christmas",
     "date": "2026-12-25T00:00:01",
+    "venue": "No Class"
+  },
+  {
+    "artist": [
+      "ANCIENT VVISDOM"
+    ],
+    "link": "https://noclasscle.com/events/ancient-vvisdom-free",
+    "date": "2026-12-26T00:00:01",
     "venue": "No Class"
   },
   {

@@ -177,6 +177,14 @@
   },
   {
     "artist": [
+      "Leftover Salmon"
+    ],
+    "link": "https://www.axs.com/events/1729161/leftover-salmon-tickets",
+    "date": "2027-03-17T20:30:00",
+    "venue": "Globe Iron"
+  },
+  {
+    "artist": [
       "Absolute Intense Wrestling, Gauntlet for the Gold 20"
     ],
     "link": "https://www.axs.com/events/1718822/absolute-intense-wrestling-tickets",
@@ -225,10 +233,18 @@
   },
   {
     "artist": [
+      "Couch"
+    ],
+    "link": "https://www.axs.com/events/1726764/couch-tickets",
+    "date": "2027-04-16T20:00:00",
+    "venue": "Globe Iron"
+  },
+  {
+    "artist": [
       "Shadow of Intent, with Archspire, Disembodied Tyrant, and Enterprise Earth"
     ],
     "link": "https://www.axs.com/events/1721132/shadow-of-intent-tickets",
-    "date": "2027-04-18T19:00:00",
+    "date": "2027-04-18T18:30:00",
     "venue": "Globe Iron"
   },
   {
@@ -237,6 +253,14 @@
     ],
     "link": "https://www.axs.com/events/1688776/bigxthaplug-tickets",
     "date": "2027-04-27T20:00:00",
+    "venue": "Globe Iron"
+  },
+  {
+    "artist": [
+      "Hippie Sabotage"
+    ],
+    "link": "https://www.axs.com/events/1730985/hippie-sabotage-tickets",
+    "date": "2027-05-02T20:00:00",
     "venue": "Globe Iron"
   },
   {

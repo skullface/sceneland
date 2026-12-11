@@ -1,18 +1,18 @@
 [
   {
     "artist": [
-      "After Care - A Queer Dance Party w/ DJs Solace & Darrell Stout - in the Underdog!"
-    ],
-    "link": "https://app.opendate.io/e/after-care-a-queer-dance-party-w-djs-solace-darrell-stout-in-the-underdog-december-10-2026-799733?default_theme=true",
-    "date": "2026-12-10T00:00:01",
-    "venue": "Happy Dog"
-  },
-  {
-    "artist": [
       "The Sonder Bombs, Biitchseat, Cool Party, Sundial - A Benefit for the Cleveland Trans Collective"
     ],
     "link": "https://app.opendate.io/e/the-sonder-bombs-biitchseat-cool-party-sundial-a-benefit-for-the-cleveland-trans-collective-december-11-2026-795741?default_theme=true",
     "date": "2026-12-11T00:00:01",
+    "venue": "Happy Dog"
+  },
+  {
+    "artist": [
+      "Cleveland Softball Holiday Party - a Benefit for City Dogs!"
+    ],
+    "link": "https://app.opendate.io/e/cleveland-softball-holiday-party-a-benefit-for-city-dogs-december-12-2026-816927?default_theme=true",
+    "date": "2026-12-12T00:00:01",
     "venue": "Happy Dog"
   },
   {
@@ -77,6 +77,14 @@
     ],
     "link": "https://app.opendate.io/e/ghostman-sandman-swisher-december-27-2026-806086?default_theme=true",
     "date": "2026-12-27T00:00:01",
+    "venue": "Happy Dog"
+  },
+  {
+    "artist": [
+      "Who Saved Who, Runaway Brother, Drag Daze"
+    ],
+    "link": "https://app.opendate.io/e/who-saved-who-runaway-brother-drag-daze-january-09-2027-816935?default_theme=true",
+    "date": "2027-01-09T00:00:01",
     "venue": "Happy Dog"
   },
   {

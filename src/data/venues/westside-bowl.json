@@ -1,14 +1,6 @@
 [
   {
     "artist": [
-      "Dungeon Synth Night"
-    ],
-    "link": "https://www.eventbrite.com/e/dungeon-synth-night-tickets-2003211915765",
-    "date": "2026-12-11T00:00:01",
-    "venue": "Westside Bowl"
-  },
-  {
-    "artist": [
       "Fitch Rock Band"
     ],
     "link": "https://www.eventbrite.com/e/fitch-rock-band-tickets-2005105011064",
@@ -29,6 +21,14 @@
     ],
     "link": "https://www.eventbrite.com/e/don-tanner-band-rajma-tickets-2006028006769",
     "date": "2026-12-19T00:00:01",
+    "venue": "Westside Bowl"
+  },
+  {
+    "artist": [
+      "The Head Trips New Years Bash"
+    ],
+    "link": "https://www.eventbrite.com/e/the-head-trips-new-years-bash-tickets-2006528820717",
+    "date": "2026-12-31T00:00:01",
     "venue": "Westside Bowl"
   },
   {
@@ -85,6 +85,14 @@
     ],
     "link": "https://www.eventbrite.com/e/sabonviolet-raypapershobo-phantasm-tickets-2005933171113",
     "date": "2026-01-30T00:00:01",
+    "venue": "Westside Bowl"
+  },
+  {
+    "artist": [
+      "Sweat, Caution Bomb, Leadfoot Granny"
+    ],
+    "link": "https://www.eventbrite.com/e/sweatcaution-bombleadfoot-granny-tickets-2006595668661",
+    "date": "2026-02-05T00:00:01",
     "venue": "Westside Bowl"
   },
   {

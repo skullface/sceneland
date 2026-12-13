@@ -1,26 +1,18 @@
 [
   {
     "artist": [
-      "HOLIDAY ART MARKET"
-    ],
-    "link": "https://noclasscle.com/events/holiday-art-market",
-    "date": "2026-12-10T00:00:01",
-    "venue": "No Class"
-  },
-  {
-    "artist": [
-      "IRON BISON"
-    ],
-    "link": "https://noclasscle.com/events/iron-bison",
-    "date": "2026-12-11T00:00:01",
-    "venue": "No Class"
-  },
-  {
-    "artist": [
       "HYPERPOP HOLIDAZE"
     ],
     "link": "https://noclasscle.com/events/hyperpop-holidaze",
     "date": "2026-12-12T00:00:01",
+    "venue": "No Class"
+  },
+  {
+    "artist": [
+      "HELLCAT GEMS TOOTH GEM POP UP"
+    ],
+    "link": "https://noclasscle.com/events/hellcat-gems-tooth-gem-pop-up-12-13",
+    "date": "2026-12-13T00:00:01",
     "venue": "No Class"
   },
   {
@@ -65,6 +57,14 @@
   },
   {
     "artist": [
+      "HELLCAT GEMS TOOTH GEM POP UP"
+    ],
+    "link": "https://noclasscle.com/events/hellcat-gems-tooth-gem-pop-up-12-20",
+    "date": "2026-12-20T00:00:01",
+    "venue": "No Class"
+  },
+  {
+    "artist": [
       "OPEN X-MAS EVE"
     ],
     "link": "https://noclasscle.com/events/open-x-mas-eve-2026",
@@ -93,6 +93,46 @@
     ],
     "link": "https://noclasscle.com/events/genderfcked",
     "date": "2026-12-28T00:00:01",
+    "venue": "No Class"
+  },
+  {
+    "artist": [
+      "SAPPHIC NEW YEAR"
+    ],
+    "link": "https://noclasscle.com/events/sapphic-new-year",
+    "date": "2027-01-01T00:00:01",
+    "venue": "No Class"
+  },
+  {
+    "artist": [
+      "SKA PROM"
+    ],
+    "link": "https://noclasscle.com/events/ska-prom-4",
+    "date": "2027-01-02T00:00:01",
+    "venue": "No Class"
+  },
+  {
+    "artist": [
+      "FIND YOUR BOO!"
+    ],
+    "link": "https://noclasscle.com/events/find-your-boo-1-3-27",
+    "date": "2027-01-03T00:00:01",
+    "venue": "No Class"
+  },
+  {
+    "artist": [
+      "BERGHAIN'T"
+    ],
+    "link": "https://noclasscle.com/events/berghaint-1-8-27",
+    "date": "2027-01-08T00:00:01",
+    "venue": "No Class"
+  },
+  {
+    "artist": [
+      "JAY WORTHY"
+    ],
+    "link": "https://noclasscle.com/events/jay-worthy",
+    "date": "2027-01-09T00:00:01",
     "venue": "No Class"
   },
   {
@@ -133,6 +173,38 @@
     ],
     "link": "https://noclasscle.com/events/girl-cologne-crownshy",
     "date": "2027-01-29T00:00:01",
+    "venue": "No Class"
+  },
+  {
+    "artist": [
+      "A.I.D. PLANT SALE + FUNDRAISER"
+    ],
+    "link": "https://noclasscle.com/events/aid-plant-sale-fundraiser",
+    "date": "2027-01-31T00:00:01",
+    "venue": "No Class"
+  },
+  {
+    "artist": [
+      "FIND YOUR BOO!"
+    ],
+    "link": "https://noclasscle.com/events/find-your-boo-2-4-27",
+    "date": "2027-02-04T00:00:01",
+    "venue": "No Class"
+  },
+  {
+    "artist": [
+      "DISFIGUREMENT"
+    ],
+    "link": "https://noclasscle.com/events/disfigurement",
+    "date": "2027-02-19T00:00:01",
+    "venue": "No Class"
+  },
+  {
+    "artist": [
+      "SAPPHIC SOCIAL"
+    ],
+    "link": "https://noclasscle.com/events/sapphic-social-2-22-27",
+    "date": "2027-02-22T00:00:01",
     "venue": "No Class"
   },
   {

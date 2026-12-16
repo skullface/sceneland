@@ -1,14 +1,6 @@
 [
   {
     "artist": [
-      "White Elephant Bingo & Ugly Sweater Contest - A Benefit for the Hunger Network"
-    ],
-    "link": "https://app.opendate.io/e/white-elephant-bingo-ugly-sweater-contest-a-benefit-for-the-hunger-network-december-15-2026-799732?default_theme=true",
-    "date": "2026-12-15T00:00:01",
-    "venue": "Happy Dog"
-  },
-  {
-    "artist": [
       "Signal Cle presents: Classical Revolution!"
     ],
     "link": "https://app.opendate.io/e/signal-cle-presents-classical-revolution-december-16-2026-797517?default_theme=true",
@@ -73,10 +65,58 @@
   },
   {
     "artist": [
+      "City Club of Cleveland presents: Happy Dog Takes on Everything"
+    ],
+    "link": "https://app.opendate.io/e/city-club-of-cleveland-presents-happy-dog-takes-on-everything-january-13-2027-819863?default_theme=true",
+    "date": "2027-01-13T00:00:01",
+    "venue": "Happy Dog"
+  },
+  {
+    "artist": [
       "\"Welcome to Cleveland\" film premiere w/ Piss Me Off, Ugly & Damaged"
     ],
     "link": "https://app.opendate.io/e/welcome-to-cleveland-film-premiere-w-piss-me-off-ugly-damaged-january-16-2027-803418?default_theme=true",
     "date": "2027-01-16T00:00:01",
+    "venue": "Happy Dog"
+  },
+  {
+    "artist": [
+      "Signal Cle presents: Classical Revolution!"
+    ],
+    "link": "https://app.opendate.io/e/signal-cle-presents-classical-revolution-january-20-2027-819876?default_theme=true",
+    "date": "2027-01-20T00:00:01",
+    "venue": "Happy Dog"
+  },
+  {
+    "artist": [
+      "Guero, Tall Grass, Funeral Proposals, Closer"
+    ],
+    "link": "https://app.opendate.io/e/guero-tall-grass-funeral-proposals-closer-january-23-2027-819880?default_theme=true",
+    "date": "2027-01-23T00:00:01",
+    "venue": "Happy Dog"
+  },
+  {
+    "artist": [
+      "Neverless, MYST, Common Threat, Due By Midnight"
+    ],
+    "link": "https://app.opendate.io/e/neverless-myst-common-threat-due-by-midnight-january-27-2027-819884?default_theme=true",
+    "date": "2027-01-27T00:00:01",
+    "venue": "Happy Dog"
+  },
+  {
+    "artist": [
+      "Private Prisons Record Release w/ Ugly & Damaged, Dukkha, Answer = Chaos"
+    ],
+    "link": "https://app.opendate.io/e/private-prisons-record-release-w-ugly-damaged-dukkha-answer-chaos-february-06-2027-819885?default_theme=true",
+    "date": "2027-02-06T00:00:01",
+    "venue": "Happy Dog"
+  },
+  {
+    "artist": [
+      "Goody and the Gospel, By Light We Loom, Great Day for Ducks"
+    ],
+    "link": "https://app.opendate.io/e/goody-and-the-gospel-by-light-we-loom-great-day-for-ducks-february-27-2027-819886?default_theme=true",
+    "date": "2027-02-27T00:00:01",
     "venue": "Happy Dog"
   }
 ]

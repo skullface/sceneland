@@ -1,1 +1,34 @@
-[]
+[
+  {
+    "artist": [
+      "phase:zero: Lady Witch, Nick Burgess, Palm Apodaca, Le Schlippy"
+    ],
+    "link": "https://secure.crobar1921.com/event/phasezero43",
+    "date": "2026-12-18T00:00:01",
+    "venue": "Crobar"
+  },
+  {
+    "artist": [
+      "Lake Erie Love Collective: Baraness, StoutXTC, Gerad G"
+    ],
+    "link": "https://secure.crobar1921.com/event/lake-erie-love-collective",
+    "date": "2026-12-19T00:00:01",
+    "venue": "Crobar"
+  },
+  {
+    "artist": [
+      "Perf: Lauren Flax, Hush, Joey Sardelle"
+    ],
+    "link": "https://secure.crobar1921.com/event/perf42",
+    "date": "2026-12-26T00:00:01",
+    "venue": "Crobar"
+  },
+  {
+    "artist": [
+      "NYE: Navy Jayde, Sleazus, Gerad G"
+    ],
+    "link": "https://secure.crobar1921.com/event/nye",
+    "date": "2026-12-31T00:00:01",
+    "venue": "Crobar"
+  }
+]

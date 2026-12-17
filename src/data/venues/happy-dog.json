@@ -1,14 +1,6 @@
 [
   {
     "artist": [
-      "Signal Cle presents: Classical Revolution!"
-    ],
-    "link": "https://app.opendate.io/e/signal-cle-presents-classical-revolution-december-16-2026-797517?default_theme=true",
-    "date": "2026-12-16T00:00:01",
-    "venue": "Happy Dog"
-  },
-  {
-    "artist": [
       "An Irish Christmas w/ Full 90!"
     ],
     "link": "https://app.opendate.io/e/an-irish-christmas-w-full-90-december-17-2026-797526?default_theme=true",
@@ -105,6 +97,14 @@
   },
   {
     "artist": [
+      "Raw Heads (Record Release), Platoon, Single File, S.M.I.L.E."
+    ],
+    "link": "https://app.opendate.io/e/raw-heads-record-release-platoon-single-file-s-m-i-l-e-january-30-2027-820361?default_theme=true",
+    "date": "2027-01-30T00:00:01",
+    "venue": "Happy Dog"
+  },
+  {
+    "artist": [
       "Private Prisons Record Release w/ Ugly & Damaged, Dukkha, Answer = Chaos"
     ],
     "link": "https://app.opendate.io/e/private-prisons-record-release-w-ugly-damaged-dukkha-answer-chaos-february-06-2027-819885?default_theme=true",
@@ -117,6 +117,14 @@
     ],
     "link": "https://app.opendate.io/e/goody-and-the-gospel-by-light-we-loom-great-day-for-ducks-february-27-2027-819886?default_theme=true",
     "date": "2027-02-27T00:00:01",
+    "venue": "Happy Dog"
+  },
+  {
+    "artist": [
+      "Redbud Bluegrass, Lea Marra and the River Boys, Billy Fortune Unit"
+    ],
+    "link": "https://app.opendate.io/e/redbud-bluegrass-lea-marra-and-the-river-boys-billy-fortune-unit-march-11-2027-820371?default_theme=true",
+    "date": "2027-03-11T00:00:01",
     "venue": "Happy Dog"
   }
 ]

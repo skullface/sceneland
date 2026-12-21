@@ -1,22 +1,6 @@
 [
   {
     "artist": [
-      "Sacksville Rhythm & Blues"
-    ],
-    "link": "https://www.eventbrite.com/e/sacksville-rhythm-blues-tickets-2006028536353",
-    "date": "2026-12-18T00:00:01",
-    "venue": "Westside Bowl"
-  },
-  {
-    "artist": [
-      "Don Tanner Band ,  Rajma"
-    ],
-    "link": "https://www.eventbrite.com/e/don-tanner-band-rajma-tickets-2006028006769",
-    "date": "2026-12-19T00:00:01",
-    "venue": "Westside Bowl"
-  },
-  {
-    "artist": [
       "La Parranda Navide\u00f1a with M.V.L.O."
     ],
     "link": "https://www.eventbrite.com/e/la-parranda-navidena-with-mvlo-tickets-2006893940801",
@@ -36,6 +20,14 @@
       "Blush, Potentia, Retrovertigo"
     ],
     "link": "https://www.eventbrite.com/e/blushpotentiaretrovertigo-tickets-2005638504758",
+    "date": "2026-01-02T00:00:01",
+    "venue": "Westside Bowl"
+  },
+  {
+    "artist": [
+      "Lyrical Lounge: New Year\u2019s Evolution"
+    ],
+    "link": "https://www.eventbrite.com/e/lyrical-lounge-new-years-evolution-tickets-2007319843688",
     "date": "2026-01-02T00:00:01",
     "venue": "Westside Bowl"
   },

@@ -1,46 +1,6 @@
 [
   {
     "artist": [
-      "DECEASED"
-    ],
-    "link": "https://noclasscle.com/events/deceased-vigil",
-    "date": "2026-12-17T00:00:01",
-    "venue": "No Class"
-  },
-  {
-    "artist": [
-      "SAPPHIC SOCIAL"
-    ],
-    "link": "https://noclasscle.com/events/sapphic-social-holidays",
-    "date": "2026-12-18T00:00:01",
-    "venue": "No Class"
-  },
-  {
-    "artist": [
-      "WESTSIDE TONY"
-    ],
-    "link": "https://noclasscle.com/events/winter-whiteout-westside-tony",
-    "date": "2026-12-19T00:00:01",
-    "venue": "No Class"
-  },
-  {
-    "artist": [
-      "ATTAXIA"
-    ],
-    "link": "https://noclasscle.com/events/attaxia-diskount-vodka-teknokrat-econocrush",
-    "date": "2026-12-20T00:00:01",
-    "venue": "No Class"
-  },
-  {
-    "artist": [
-      "HELLCAT GEMS TOOTH GEM POP UP"
-    ],
-    "link": "https://noclasscle.com/events/hellcat-gems-tooth-gem-pop-up-12-20",
-    "date": "2026-12-20T00:00:01",
-    "venue": "No Class"
-  },
-  {
-    "artist": [
       "OPEN X-MAS EVE"
     ],
     "link": "https://noclasscle.com/events/open-x-mas-eve-2026",
@@ -121,6 +81,14 @@
   },
   {
     "artist": [
+      "GOTTA SNATCH 'EM ALL"
+    ],
+    "link": "https://noclasscle.com/events/gotta-snatch-em-all-ice-snow",
+    "date": "2027-01-15T00:00:01",
+    "venue": "No Class"
+  },
+  {
+    "artist": [
       "JUDGEMENT DAY 4"
     ],
     "link": "https://noclasscle.com/events/judgement-day-4",
@@ -133,6 +101,14 @@
     ],
     "link": "https://noclasscle.com/events/otay-onii",
     "date": "2027-01-17T00:00:01",
+    "venue": "No Class"
+  },
+  {
+    "artist": [
+      "AMPOLLA"
+    ],
+    "link": "https://noclasscle.com/events/ampolla",
+    "date": "2027-01-22T00:00:01",
     "venue": "No Class"
   },
   {

@@ -1,14 +1,6 @@
 [
   {
     "artist": [
-      "La Parranda Navide\u00f1a with M.V.L.O."
-    ],
-    "link": "https://www.eventbrite.com/e/la-parranda-navidena-with-mvlo-tickets-2006893940801",
-    "date": "2026-12-26T00:00:01",
-    "venue": "Westside Bowl"
-  },
-  {
-    "artist": [
       "The Head Trips New Years Bash"
     ],
     "link": "https://www.eventbrite.com/e/the-head-trips-new-years-bash-tickets-2006528820717",
@@ -17,17 +9,17 @@
   },
   {
     "artist": [
-      "Blush, Potentia, Retrovertigo"
+      "Lyrical Lounge: New Year\u2019s Evolution"
     ],
-    "link": "https://www.eventbrite.com/e/blushpotentiaretrovertigo-tickets-2005638504758",
+    "link": "https://www.eventbrite.com/e/lyrical-lounge-new-years-evolution-tickets-2007319843688",
     "date": "2026-01-02T00:00:01",
     "venue": "Westside Bowl"
   },
   {
     "artist": [
-      "Lyrical Lounge: New Year\u2019s Evolution"
+      "Blush, Potentia, Retrovertigo"
     ],
-    "link": "https://www.eventbrite.com/e/lyrical-lounge-new-years-evolution-tickets-2007319843688",
+    "link": "https://www.eventbrite.com/e/blushpotentiaretrovertigo-tickets-2005638504758",
     "date": "2026-01-02T00:00:01",
     "venue": "Westside Bowl"
   },
@@ -44,6 +36,14 @@
       "Vices, Eastern Recluse, Fog Giant"
     ],
     "link": "https://www.eventbrite.com/e/viceseastern-reclusefog-giant-tickets-2005914342797",
+    "date": "2026-01-09T00:00:01",
+    "venue": "Westside Bowl"
+  },
+  {
+    "artist": [
+      "Break the Sky, Amateur Saboteur, Pug Muzzle"
+    ],
+    "link": "https://www.eventbrite.com/e/break-the-skyamateur-saboteurpug-muzzle-tickets-2007989296038",
     "date": "2026-01-09T00:00:01",
     "venue": "Westside Bowl"
   },
@@ -73,6 +73,14 @@
   },
   {
     "artist": [
+      "Snacks & Wine"
+    ],
+    "link": "https://www.eventbrite.com/e/snacks-wine-tickets-2008044196246",
+    "date": "2026-01-24T00:00:01",
+    "venue": "Westside Bowl"
+  },
+  {
+    "artist": [
       "Sabon, Violet Ray, Papers, Hobo Phantasm"
     ],
     "link": "https://www.eventbrite.com/e/sabonviolet-raypapershobo-phantasm-tickets-2005933171113",
@@ -81,9 +89,9 @@
   },
   {
     "artist": [
-      "Sweat, Caution Bomb, Leadfoot Granny"
+      "Sweat, Caution Bomb, Century III"
     ],
-    "link": "https://www.eventbrite.com/e/sweatcaution-bombleadfoot-granny-tickets-2006595668661",
+    "link": "https://www.eventbrite.com/e/sweatcaution-bombcentury-iii-tickets-2006595668661",
     "date": "2026-02-05T00:00:01",
     "venue": "Westside Bowl"
   },

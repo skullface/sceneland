@@ -134,5 +134,14 @@
     "link": "https://www.rocketarena.com/events/detail/ella-langley-270610",
     "date": "2027-06-10T00:00:01",
     "venue": "Rocket Arena"
+  },
+  {
+    "artist": [
+      "Def Leppard and Goo Goo Dolls",
+      "The Struts"
+    ],
+    "link": "https://www.rocketarena.com/events/detail/def-leppard-270621",
+    "date": "2027-06-21T00:00:01",
+    "venue": "Rocket Arena"
   }
 ]

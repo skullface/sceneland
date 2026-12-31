@@ -1,15 +1,6 @@
 [
   {
     "artist": [
-      "Harlem Globetrotters",
-      "Rivalry Tour Presented By Sprite"
-    ],
-    "link": "https://www.rocketarena.com/events/detail/the-harlem-globetrotters-261230",
-    "date": "2026-12-30T00:00:01",
-    "venue": "Rocket Arena"
-  },
-  {
-    "artist": [
       "Dancing with the Stars: Live! \u2013 2027 Tour"
     ],
     "link": "https://www.rocketarena.com/events/detail/dwts-270126",
@@ -142,6 +133,15 @@
     ],
     "link": "https://www.rocketarena.com/events/detail/def-leppard-270621",
     "date": "2027-06-21T00:00:01",
+    "venue": "Rocket Arena"
+  },
+  {
+    "artist": [
+      "Hilary Duff: the lucky me tour",
+      "Dashboard Confessional"
+    ],
+    "link": "https://www.rocketarena.com/events/detail/hilary-duff-271013",
+    "date": "2027-10-13T00:00:01",
     "venue": "Rocket Arena"
   }
 ]
